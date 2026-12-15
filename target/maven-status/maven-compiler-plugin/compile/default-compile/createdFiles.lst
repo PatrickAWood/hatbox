@@ -1,0 +1,10 @@
+com\pw\hatbox\domain\entity\User.class
+com\pw\hatbox\controller\UserController.class
+com\pw\hatbox\service\impl\UserServiceImpl.class
+com\pw\hatbox\controller\BaseController.class
+com\pw\hatbox\repository\UserRepository.class
+com\pw\hatbox\domain\entity\User$UserBuilder.class
+com\pw\hatbox\config\DatabaseConfiguration.class
+com\pw\hatbox\service\UserService.class
+com\pw\hatbox\HatboxApplication.class
+com\pw\hatbox\config\KafkaConfiguration.class

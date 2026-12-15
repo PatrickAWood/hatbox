@@ -13,7 +13,7 @@ public class BaseController {
     @GetMapping
     public String get() {
         return """
-            Hello and welcome to hatbox: <a href="/user">reactive stream of users</a>; <a href="/user/list">list of users</a>
+            Hello and welcome to hatbox: <a href="/user/getWithAddress">reactive stream of users</a>; <a href="/user/list">list of users</a>
         """;
     }
 
