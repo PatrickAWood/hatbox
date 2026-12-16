@@ -1,15 +1,8 @@
 import time
-import math  # Rule 2: Unused import
-
 # Global state mutated directly (Rule 1: Makes testing hard)
 DB_CACHE = []
 
 def proc(d, f=False, x=0):
-    # Rule 2: Dead/commented-out code
-    # old_res = d['val'] * 1.15
-    # print("Debug:", old_res)
-    
-    temp_flag = True  # Rule 2: Unused variable
     res = []
     
     # Rule 4: God function doing validation, calculation, I/O, and formatting
